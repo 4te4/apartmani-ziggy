@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Video - Apartmani Ziggy</title>
+  <meta name="description" content="Promo video Biograda na Moru">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="zaglavlje">
+    <button class="gumb-izbornik" aria-label="Otvori izbornik" aria-controls="mySidebar" onclick="w3_open()">☰</button>
+    <a href="index.html" class="logo" aria-label="Početna">
+      <img src="logo.svg" alt="logo">
+    </a>
+  </header>
+
+  <nav id="mySidebar" class="izbornik" role="navigation" aria-label="Glavni izbornik">
+    <a href="javascript:void(0)" class="gumb-zatvori" onclick="w3_close()">Izađi iz izbornika ✕</a>
+
+    <div class="kutija-loga">
+      <a href="index.html" aria-label="Povratak na početnu">
+        <img src="logo.svg" alt="logo" class="logo-slika">
+      </a>
+    </div>
+
+    <ul class="izbornik-lista">
+      <li><a href="index.html"  onclick="w3_close()">Početna</a></li>
+      <li><a href="onama.html"    onclick="w3_close()">O nama</a></li>
+      <li><a href="ponuda.html"   onclick="w3_close()">Ponuda</a></li>
+      <li><a href="galerija.html" onclick="w3_close()">Galerija</a></li>
+      <li><a href="video.html"    onclick="w3_close()" class="active">Video</a></li>
+      <li><a href="kontakt.html"  onclick="w3_close()">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <div id="prekrivac" class="prekrivac" onclick="w3_close()" aria-hidden="true" title="Zatvori izbornik"></div>
+
+  <main class="sadrzaj-glavni" role="main" aria-labelledby="naslov-video">
+    <section class="uvod" aria-labelledby="naslov-video" style="gap:16px; min-height:auto; justify-content:flex-start;">
+      <h1 id="naslov-video">Video</h1>
+
+      <p class="traka">Pogledajte kratak promo video našeg grada!</p>
+
+      <div class="traka" style="max-width:900px; padding:0;">
+        <video class="video-player" controls preload="metadata">
+          <source src="video.mp4" type="video/mp4">
+          <source src="movie.ogg" type="video/ogg">
+          Vaš preglednik ne podržava HTML5 video.
+        </video>
+      </div>
+
+      <p class="traka" style="max-width:900px; text-align:center; font-size:20px;">
+        Slike korištene u videu preuzete su sa Facebook stranice
+        <a href="https://www.facebook.com/LikeBiograd" target="_blank" rel="noopener">Like Biograd</a>.
+      </p>
+    </section>
+  </main>
+
+  <script>
+    const sidebar = document.getElementById('mySidebar');
+    const prekrivac = document.getElementById('prekrivac');
+
+    function w3_open() {
+      sidebar.classList.add('show');
+      prekrivac.classList.add('show');
+      document.body.classList.add('no-scroll');
+    }
+    function w3_close() {
+      sidebar.classList.remove('show');
+      prekrivac.classList.remove('show');
+      document.body.classList.remove('no-scroll');
+    }
+  </script>
+</body>
+</html>

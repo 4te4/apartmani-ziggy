@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O nama - Apartmani Ziggy</title>
+  <meta name="description" content="O nama">
+
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="zaglavlje">
+    <button class="gumb-izbornik" aria-label="Otvori izbornik" aria-controls="mySidebar" onclick="w3_open()">☰</button>
+    <a href="index.html" class="logo" aria-label="Početna">
+      <img src="logo.svg" alt="logo">
+    </a>
+  </header>
+
+  <nav id="mySidebar" class="izbornik" role="navigation" aria-label="Glavni izbornik">
+    <a href="javascript:void(0)" class="gumb-zatvori" onclick="w3_close()">Izađi iz izbornika ✕</a>
+
+    <div class="kutija-loga">
+      <a href="index.html" aria-label="Povratak na početnu">
+        <img src="logo.svg" alt="logo" class="logo-slika">
+      </a>
+    </div>
+
+    <ul class="izbornik-lista">
+      <li><a href="index.html"  onclick="w3_close()">Početna</a></li>
+      <li><a href="onama.html"    onclick="w3_close()" class="active">O nama</a></li>
+      <li><a href="ponuda.html"   onclick="w3_close()">Ponuda</a></li>
+      <li><a href="galerija.html" onclick="w3_close()">Galerija</a></li>
+      <li><a href="video.html"    onclick="w3_close()">Video</a></li>
+      <li><a href="kontakt.html"  onclick="w3_close()">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <div id="prekrivac" class="prekrivac" onclick="w3_close()" aria-hidden="true" title="Zatvori izbornik"></div>
+
+  <main class="sadrzaj-glavni" role="main" aria-labelledby="naslov-onama">
+    <section class="uvod" aria-labelledby="naslov-onama" style="gap:18px;">
+      <h1 id="naslov-onama">Nešto malo o nama</h1>
+
+      <p class="traka">
+        Smješteni smo u <strong>Biogradu na Moru</strong>, nedaleko Zadra, i nudimo udoban smještaj u blizini
+        centra. Plaža i riva su na nekoliko minuta šetnje, pa možete provesti odmor u potpunoj opuštenosti.
+      </p>
+
+      <p class="traka">
+        Naš grad nudi pregršt aktivnosti: biciklijada, Slovenski vikend (1. svibnja),
+        <em>Gastro Biograd</em> u lipnju, Biogradska noć i <em>Biograd Street Music Festival</em>.
+        Ljubitelji jedrenja uživat će u dvije marine i poznatom <em>Biograd Boat Showu</em>.
+      </p>
+
+      <p class="traka">
+        U blizini su i nacionalni parkovi, predivni otočići te gradovi bogate kulturne baštine — idealni za jednodnevne izlete.
+      </p>
+
+      <p class="traka">
+        Turizmom se bavimo godinama i veselimo se svakom gostu. Trudimo se da se osjećate kao kod kuće — čisto, jednostavno i uz prijateljsku komunikaciju.
+      </p>
+
+      <figure class="traka" style="padding:0; max-width:800px;">
+        <img src="ziggy.jpg" alt="Mačak Ziggy" style="width:300px; height:auto; border-radius:50%; display:block; margin:16px auto;">
+        <figcaption style="padding:8px 12px; text-align:center;">
+          Iako najčešće ozbiljan, s radošću Vas iščekuje naš <strong>mačak Ziggy</strong> po kojem su apartmani dobili ime i ideju za logo. &#128515;
+        </figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <script>
+    const sidebar = document.getElementById('mySidebar');
+    const prekrivac = document.getElementById('prekrivac');
+
+    function w3_open() {
+      sidebar.classList.add('show');
+      prekrivac.classList.add('show');
+      document.body.classList.add('no-scroll');
+    }
+    function w3_close() {
+      sidebar.classList.remove('show');
+      prekrivac.classList.remove('show');
+      document.body.classList.remove('no-scroll');
+    }
+  </script>
+</body>
+</html>

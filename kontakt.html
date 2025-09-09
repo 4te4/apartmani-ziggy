@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt</title>
+  <meta name="description" content="Kontakt">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="zaglavlje">
+    <button class="gumb-izbornik" aria-label="Otvori izbornik" aria-controls="mySidebar" onclick="w3_open()">☰</button>
+    <a href="index.html" class="logo" aria-label="Početna">
+      <img src="logo.svg" alt="logo">
+    </a>
+  </header>
+
+  <nav id="mySidebar" class="izbornik" role="navigation" aria-label="Glavni izbornik">
+    <a href="javascript:void(0)" class="gumb-zatvori" onclick="w3_close()">Izađi iz izbornika ✕</a>
+
+    <div class="kutija-loga">
+      <a href="index.html" aria-label="Povratak na početnu">
+        <img src="logo.svg" alt="logo" class="logo-slika">
+      </a>
+    </div>
+
+    <ul class="izbornik-lista">
+      <li><a href="index.html"  onclick="w3_close()">Početna</a></li>
+      <li><a href="onama.html"    onclick="w3_close()">O nama</a></li>
+      <li><a href="ponuda.html"   onclick="w3_close()">Ponuda</a></li>
+      <li><a href="galerija.html" onclick="w3_close()">Galerija</a></li>
+      <li><a href="video.html"    onclick="w3_close()">Video</a></li>
+      <li><a href="kontakt.html"  onclick="w3_close()" class="active">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <div id="prekrivac" class="prekrivac" onclick="w3_close()" aria-hidden="true" title="Zatvori izbornik"></div>
+
+  <main class="sadrzaj-glavni" role="main" aria-labelledby="naslov-kontakt">
+    <section class="uvod" aria-labelledby="naslov-kontakt" style="gap:16px; min-height:auto; justify-content:flex-start;">
+      <h1 id="naslov-kontakt">Kontakt</h1>
+
+      <div class="traka" style="max-width:900px; text-align:center;">
+        <p><strong>Adresa:</strong> Franje Račkog 1A, 23210 Biograd na Moru</p>
+        <p><strong>Tel:</strong>
+          <a href="tel:+38523385665">023 385 665</a> •
+          <a href="tel:+385955222299">+385 95 522 22 99</a>
+        </p>
+        <p><strong>E-mail:</strong>
+          <a href="mailto:antea.krstinic@student.uniri.hr">antea.krstinic@student.uniri.hr</a>
+        </p>
+      </div>
+
+      <form class="traka forma" action="mailto:antea.krstinic@student.uniri.hr" method="post" enctype="text/plain" style="max-width:900px;">
+        <label for="ime">Ime i prezime</label>
+        <input id="ime" name="Ime i prezime" type="text" required>
+
+        <label for="mail">E-mail</label>
+        <input id="mail" name="E-mail" type="email" required>
+
+        <label for="poruka">Poruka</label>
+        <textarea id="poruka" name="Poruka" rows="5" required></textarea>
+
+        <div class="gumbi-forme">
+          <button type="submit">Pošalji</button>
+          <button type="reset">Obriši</button>
+        </div>
+      </form>
+
+      <div class="traka" style="max-width:900px;">
+        <h2 style="margin:0 0 8px; text-align:center;">Kako do nas</h2>
+        <iframe
+          src="https://www.google.com/maps?q=Franje%20Ra%C4%8Dkog%201A%2C%2023210%20Biograd%20na%20Moru&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          style="border:0; width:100%; height:300px; border-radius:6px;">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const sidebar = document.getElementById('mySidebar');
+    const prekrivac = document.getElementById('prekrivac');
+
+    function w3_open() {
+      sidebar.classList.add('show');
+      prekrivac.classList.add('show');
+      document.body.classList.add('no-scroll');
+    }
+    function w3_close() {
+      sidebar.classList.remove('show');
+      prekrivac.classList.remove('show');
+      document.body.classList.remove('no-scroll');
+    }
+  </script>
+</body>
+</html>

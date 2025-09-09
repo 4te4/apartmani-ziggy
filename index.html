@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apartmani Ziggy - Početna</title>
+  <meta name="description" content="Apartmani Ziggy">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="zaglavlje">
+    <button class="gumb-izbornik" aria-label="Otvori izbornik" aria-controls="mySidebar" onclick="w3_open()">☰</button>
+    <a href="index.html" class="logo" aria-label="Početna">
+      <img src="logo.svg" alt="logo">
+    </a>
+  </header>
+
+  <nav id="mySidebar" class="izbornik" role="navigation" aria-label="Glavni izbornik">
+    <a href="javascript:void(0)" class="gumb-zatvori" onclick="w3_close()">Izađi iz izbornika ✕</a>
+
+    <div class="kutija-loga">
+      <a href="index.html" aria-label="Povratak na početnu">
+        <img src="logo.svg" alt="logo" class="logo-slika">
+      </a>
+    </div>
+
+    <ul class="izbornik-lista">
+      <li><a href="index.html"  onclick="w3_close()" class="active">Početna</a></li>
+      <li><a href="onama.html"    onclick="w3_close()">O nama</a></li>
+      <li><a href="ponuda.html"   onclick="w3_close()">Ponuda</a></li>
+      <li><a href="galerija.html" onclick="w3_close()">Galerija</a></li>
+      <li><a href="video.html"    onclick="w3_close()">Video</a></li>
+      <li><a href="kontakt.html"  onclick="w3_close()">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <div id="prekrivac" class="prekrivac" onclick="w3_close()" aria-hidden="true" title="Zatvori izbornik"></div>
+
+  <main class="sadrzaj-glavni" role="main" aria-labelledby="naslov">
+    <section class="uvod" aria-labelledby="naslov" style="gap:15px;">
+      <h1 id="naslov">Dobro došli!</h1>
+      <p class="traka">Dobro došli u Biograd na Moru!</p>
+      <p class="traka">Otkrijte čari ugodnog odmora i nezaboravnog iskustva</p>
+      <h2 class="traka">uz ovaj prekrasan gradić na obali.</h2>
+      <p class="traka traka-velika">Postanite naš gost! &#128515;</p>
+    </section>
+  </main>
+
+  <script>
+    const sidebar = document.getElementById('mySidebar');
+    const prekrivac = document.getElementById('prekrivac');
+
+    function w3_open() {
+      sidebar.classList.add('show');
+      prekrivac.classList.add('show');
+      document.body.classList.add('no-scroll');
+    }
+    function w3_close() {
+      sidebar.classList.remove('show');
+      prekrivac.classList.remove('show');
+      document.body.classList.remove('no-scroll');
+    }
+  </script>
+</body>
+</html>

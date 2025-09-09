@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ponuda - Apartmani Ziggy</title>
+  <meta name="description" content="Ponuda">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="zaglavlje">
+    <button class="gumb-izbornik" aria-label="Otvori izbornik" aria-controls="mySidebar" onclick="w3_open()">☰</button>
+    <a href="index.html" class="logo" aria-label="Početna">
+      <img src="logo.svg" alt="logo">
+    </a>
+  </header>
+
+  <nav id="mySidebar" class="izbornik" role="navigation" aria-label="Glavni izbornik">
+    <a href="javascript:void(0)" class="gumb-zatvori" onclick="w3_close()">Izađi iz izbornika ✕</a>
+
+    <div class="kutija-loga">
+      <a href="index.html" aria-label="Povratak na početnu">
+        <img src="logo.svg" alt="logo" class="logo-slika">
+      </a>
+    </div>
+
+    <ul class="izbornik-lista">
+      <li><a href="index.html"  onclick="w3_close()">Početna</a></li>
+      <li><a href="onama.html"    onclick="w3_close()">O nama</a></li>
+      <li><a href="ponuda.html"   onclick="w3_close()" class="active">Ponuda</a></li>
+      <li><a href="galerija.html" onclick="w3_close()">Galerija</a></li>
+      <li><a href="video.html"    onclick="w3_close()">Video</a></li>
+      <li><a href="kontakt.html"  onclick="w3_close()">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <div id="prekrivac" class="prekrivac" onclick="w3_close()" aria-hidden="true" title="Zatvori izbornik"></div>
+
+  <main class="sadrzaj-glavni" role="main" aria-labelledby="naslov-ponuda">
+    <section class="uvod" aria-labelledby="naslov-ponuda" style="gap:18px;">
+      <h1 id="naslov-ponuda">Naša ponuda</h1>
+
+      <div class="traka" style="max-width:900px;">
+        <h2 style="margin:6px 0 12px; text-align:center;">Što svaki apartman nudi?</h2>
+        <ul class="pogodnosti">
+          <li><span class="ikona">&#128246;</span> Besplatan Wi-Fi</li>
+          <li><span class="ikona">&#127359;</span> Besplatan parking</li>
+          <li><span class="ikona">&#128685;</span> Sobe za nepušače</li>
+          <li><span class="ikona">&#128062;</span> Dozvoljeni kućni ljubimci</li>
+          <li><span class="ikona">&#10052;</span> Klima uređaj</li>
+          <li><span class="ikona">&#129385;</span> Korištenje dvorišnog roštilja</li>
+        </ul>
+      </div>
+
+      <div class="kartice">
+        <article class="kartica" id="simba">
+          <h3>Jednosobni apartman “Simba” <span class="button">2 osobe</span></h3>
+          <ul>
+            <li>Prizemlje, spavaća soba, kuhinja s blagovaonicom, kupaonica</li>
+            <li>Natkrivena terasa sa stolom i stolicama</li>
+          </ul>
+          <a class="gumb-link" href="galerija.html#jednosobni">Pogledaj u galeriji</a>
+        </article>
+
+        <article class="kartica" id="gizmo">
+          <h3>Studio apartman “Gizmo” <span class="button">2 osobe</span></h3>
+          <ul>
+            <li>Prvi kat; kupaonica te zajednički prostor (soba + kuhinja)</li>
+            <li>Natkriveni balkon sa sjedećom garniturom</li>
+          </ul>
+          <a class="gumb-link" href="galerija.html#studio">Pogledaj u galeriji</a>
+        </article>
+
+        <article class="kartica puna" id="ziggy">
+          <h3>Dvosobni apartman “Ziggy” <span class="button">4-5 osoba</span></h3>
+          <ul>
+            <li>Prizemlje; dvije spavaće sobe, dnevni boravak, kuhinja i blagovaonica, kupaonica</li>
+            <li>Natkrivena terasa sa stolom i stolicama</li>
+          </ul>
+          <a class="gumb-link" href="galerija.html#dvosobni">Pogledaj u galeriji</a>
+        </article>
+      </div>
+
+      <div class="traka" style="max-width:900px;">
+        <h2 style="margin:8px 0 12px; text-align:center;">Cijena noćenja po datumima</h2>
+        <table style="width:100%; border-collapse:collapse; font-size:20px;">
+          <thead>
+            <tr>
+              <th style="border:1px solid #999; padding:8px; background:rgba(255,255,255,.4);">Apartman</th>
+              <th style="border:1px solid #999; padding:8px; background:rgba(255,255,255,.4);">15.06.–15.07.</th>
+              <th style="border:1px solid #999; padding:8px; background:rgba(255,255,255,.4);">15.07.–15.08.</th>
+              <th style="border:1px solid #999; padding:8px; background:rgba(255,255,255,.4);">15.08.–15.09.</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="border:1px solid #999; padding:8px;">Jednosobni</td>
+              <td style="border:1px solid #999; padding:8px;">55 €</td>
+              <td style="border:1px solid #999; padding:8px;">70 €</td>
+              <td style="border:1px solid #999; padding:8px;">50 €</td>
+            </tr>
+            <tr>
+              <td style="border:1px solid #999; padding:8px;">Studio</td>
+              <td style="border:1px solid #999; padding:8px;">50 €</td>
+              <td style="border:1px solid #999; padding:8px;">65 €</td>
+              <td style="border:1px solid #999; padding:8px;">50 €</td>
+            </tr>
+            <tr>
+              <td style="border:1px solid #999; padding:8px;">Dvosobni</td>
+              <td style="border:1px solid #999; padding:8px;">65 €</td>
+              <td style="border:1px solid #999; padding:8px;">80 €</td>
+              <td style="border:1px solid #999; padding:8px;">60 €</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="traka traka-velika" style="margin-top:6px;">
+        Za rezervacije i informacije ; <a href="kontakt.html" style="color:#1d3557; text-decoration:underline;">kontaktirajte nas</a>. 😃
+      </p>
+    </section>
+  </main>
+
+  <script>
+    const sidebar = document.getElementById('mySidebar');
+    const prekrivac = document.getElementById('prekrivac');
+
+    function w3_open() {
+      sidebar.classList.add('show');
+      prekrivac.classList.add('show');
+      document.body.classList.add('no-scroll');
+    }
+    function w3_close() {
+      sidebar.classList.remove('show');
+      prekrivac.classList.remove('show');
+      document.body.classList.remove('no-scroll');
+    }
+  </script>
+</body>
+</html>

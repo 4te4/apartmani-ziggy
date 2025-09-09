@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galerija - Apartmani Ziggy</title>
+  <meta name="description" content="Galerija">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="zaglavlje">
+    <button class="gumb-izbornik" aria-label="Otvori izbornik" aria-controls="mySidebar" onclick="w3_open()">☰</button>
+    <a href="index.html" class="logo" aria-label="Početna">
+      <img src="logo.svg" alt="logo">
+    </a>
+  </header>
+
+  <nav id="mySidebar" class="izbornik" role="navigation" aria-label="Glavni izbornik">
+    <a href="javascript:void(0)" class="gumb-zatvori" onclick="w3_close()">Izađi iz izbornika ✕</a>
+
+    <div class="kutija-loga">
+      <a href="index.html" aria-label="Povratak na početnu">
+        <img src="logo.svg" alt="logo" class="logo-slika">
+      </a>
+    </div>
+
+    <ul class="izbornik-lista">
+      <li><a href="index.html"  onclick="w3_close()">Početna</a></li>
+      <li><a href="onama.html"    onclick="w3_close()">O nama</a></li>
+      <li><a href="ponuda.html"   onclick="w3_close()">Ponuda</a></li>
+      <li><a href="galerija.html" onclick="w3_close()" class="active">Galerija</a></li>
+      <li><a href="video.html"    onclick="w3_close()">Video</a></li>
+      <li><a href="kontakt.html"  onclick="w3_close()">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <div id="prekrivac" class="prekrivac" onclick="w3_close()" aria-hidden="true" title="Zatvori izbornik"></div>
+
+  <main class="sadrzaj-glavni" role="main" aria-labelledby="naslov-galerija">
+
+    <section class="uvod" aria-labelledby="naslov-galerija" style="gap:16px; min-height:auto; justify-content:flex-start;">
+      <h1 id="naslov-galerija">Galerija</h1>
+    </section>
+
+    <section aria-labelledby="jednosobni-naslov" style="margin:10px auto; max-width:1000px;">
+      <h2 id="jednosobni" class="traka" style="text-align:center;" aria-labelledby="jednosobni-naslov">Jednosobni apartman Simba</h2>
+      <div class="mreza-slike">
+        <a href="slike2/JPEG/1.jpg"   target="_blank"><img src="slike2/JPEG/1.jpg"   alt="Simba"></a>
+        <a href="slike2/JPEG/2.jpg"   target="_blank"><img src="slike2/JPEG/2.jpg"   alt="Simba"></a>
+        <a href="slike2/JPEG/3.jpg"   target="_blank"><img src="slike2/JPEG/3.jpg"   alt="Simba"></a>
+        <a href="slike2/JPEG/4.jpg"   target="_blank"><img src="slike2/JPEG/4.jpg"   alt="Simba"></a>
+        <a href="slike2/JPEG/5.jpg"   target="_blank"><img src="slike2/JPEG/5.jpg"   alt="Simba"></a>
+        <a href="slike2/JPEG/6.jpg"   target="_blank"><img src="slike2/JPEG/6.jpg"   alt="Simba"></a>
+      </div>
+    </section>
+
+    <section aria-labelledby="studio-naslov" style="margin:10px auto; max-width:1000px;">
+      <h2 id="studio" class="traka" style="text-align:center;" aria-labelledby="studio-naslov">Studio apartman Gizmo</h2>
+      <div class="mreza-slike">
+        <a href="slike2/JPEG/11.jpg"  target="_blank"><img src="slike2/JPEG/11.jpg"  alt="Gizmo"></a>
+        <a href="slike2/JPEG/22.jpg"  target="_blank"><img src="slike2/JPEG/22.jpg"  alt="Gizmo"></a>
+        <a href="slike2/JPEG/33.jpg"  target="_blank"><img src="slike2/JPEG/33.jpg"  alt="Gizmo"></a>
+        <a href="slike2/JPEG/44.jpg"  target="_blank"><img src="slike2/JPEG/44.jpg"  alt="Gizmo"></a>
+        <a href="slike2/JPEG/55.jpg"  target="_blank"><img src="slike2/JPEG/55.jpg"  alt="Gizmo"></a>
+      </div>
+    </section>
+
+    <section aria-labelledby="dvosobni-naslov" style="margin:10px auto; max-width:1000px;">
+      <h2 id="dvosobni" class="traka" style="text-align:center;" aria-labelledby="dvosobni-naslov">Dvosobni apartman Ziggy</h2>
+      <div class="mreza-slike">
+        <a href="slike2/JPEG/111.jpg" target="_blank"><img src="slike2/JPEG/111.jpg" alt="Ziggy"></a>
+        <a href="slike2/JPEG/222.jpg" target="_blank"><img src="slike2/JPEG/222.jpg" alt="Ziggy"></a>
+        <a href="slike2/JPEG/333.jpg" target="_blank"><img src="slike2/JPEG/333.jpg" alt="Ziggy"></a>
+        <a href="slike2/JPEG/444.jpg" target="_blank"><img src="slike2/JPEG/444.jpg" alt="Ziggy"></a>
+        <a href="slike2/JPEG/555.jpg" target="_blank"><img src="slike2/JPEG/555.jpg" alt="Ziggy"></a>
+        <a href="slike2/JPEG/666.jpg" target="_blank"><img src="slike2/JPEG/666.jpg" alt="Ziggy"></a>
+        <a href="slike2/JPEG/777.jpg" target="_blank"><img src="slike2/JPEG/777.jpg" alt="Ziggy"></a>
+        <a href="slike2/JPEG/888.jpg" target="_blank"><img src="slike2/JPEG/888.jpg" alt="Ziggy"></a>
+        <a href="slike2/JPEG/999.jpg" target="_blank"><img src="slike2/JPEG/999.jpg" alt="Ziggy"></a>
+        <a href="slike2/JPEG/000.jpg" target="_blank"><img src="slike2/JPEG/000.jpg" alt="Ziggy"></a>
+        <a href="slike2/JPEG/00.jpg"  target="_blank"><img src="slike2/JPEG/00.jpg"  alt="Ziggy"></a>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    const sidebar = document.getElementById('mySidebar');
+    const prekrivac = document.getElementById('prekrivac');
+
+    function w3_open() {
+      sidebar.classList.add('show');
+      prekrivac.classList.add('show');
+      document.body.classList.add('no-scroll');
+    }
+    function w3_close() {
+      sidebar.classList.remove('show');
+      prekrivac.classList.remove('show');
+      document.body.classList.remove('no-scroll');
+    }
+  </script>
+</body>
+</html>
